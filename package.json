@@ -1,0 +1,25 @@
+{
+  "name": "k6-analyzer",
+  "version": "1.0.0",
+  "description": "Analyze k6 CSV performance reports with TypeScript",
+  "main": "dist/index.js",
+  "bin": {
+    "k6-analyzer": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "start": "node dist/index.js",
+    "test": "echo \"No tests yet\""
+  },
+  "keywords": ["k6", "performance", "testing", "csv", "analyzer"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "csv-parser": "^3.0.0"
+  }
+}
